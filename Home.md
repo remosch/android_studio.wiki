@@ -2,4 +2,4 @@
 
 * Playground for Android / GitHub
 
-![Pin](C:\Users\Public\Pictures\Sample Pictures\Penguins.jpg)
+
